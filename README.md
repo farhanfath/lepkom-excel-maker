@@ -4,6 +4,14 @@ Automation tool untuk generate spreadsheet penilaian kursus pengulangan (remedia
 
 ---
 
+## Demo
+
+![Demo App](demo/demo-app.png)
+
+> Pilih file master → klik Generate → spreadsheet langsung terbuat di folder output bertimestamp.
+
+---
+
 ## Fitur
 
 - Membaca data PJ, asisten, dan praktikan dari satu master spreadsheet
@@ -28,7 +36,6 @@ spreadsheet-maker/
 │       ├── Pengulangan Turunan DBMS.xlsx
 │       ├── Pengulangan Turunan WEB.xlsx
 │       └── Pengulangan Turunan NETWORK.xlsx
-└── example/      # Contoh file referensi
 ```
 
 ---
