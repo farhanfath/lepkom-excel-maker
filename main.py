@@ -366,7 +366,11 @@ def generate(master_path, output_dir="output"):
         build_penilaian(ws_p, materi, pj, asisten_groups)
         build_absen(ws_a, pj, asisten_list, dates)
 
-        fname = f"Pengulangan Turunan {materi}.xlsx"
+        date_suffix = ""
+        if dates:
+            d1, d2 = dates[0], dates[-1]
+            date_suffix = f" {d1.day} - {d2.day} {MONTH_NAME[d2.month]}"
+        fname = f"Pengulangan Turunan {materi}{date_suffix}.xlsx"
         fpath = os.path.join(output_dir, fname)
         wb.save(fpath)
         print(f"[OK]   Generated: {fpath}")
